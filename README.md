@@ -1,4 +1,4 @@
-# Hi there, I'm Mile 
+# Hi there,
 
 ## About Me
 
